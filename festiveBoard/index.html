@@ -244,6 +244,9 @@ textarea.summary{width:100%;min-height:190px;background:var(--bg);border:1px sol
 @media (prefers-reduced-motion:no-preference){
   .seat{transition:background .12s,border-color .12s}
 }
+/* until a key is accepted, show nothing but the connect box */
+body.locked .stats,body.locked .tabs,body.locked #view,body.locked .date,body.locked #disc,body.locked .conn{display:none!important}
+body.locked .gate{background:var(--bg)}
 .gate{position:fixed;inset:0;background:rgba(10,16,30,.6);display:flex;align-items:center;justify-content:center;padding:16px;z-index:100}
 .gate form{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;max-width:360px;width:100%;display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow)}
 .gate h2{font-family:var(--display);font-size:15px;letter-spacing:.14em;text-transform:uppercase;margin:0}
@@ -252,7 +255,7 @@ textarea.summary{width:100%;min-height:190px;background:var(--bg);border:1px sol
 [hidden]{display:none!important}
 </style>
 </head>
-<body>
+<body class="locked">
 <div class="wrap">
   <header class="top">
     <div>
@@ -414,6 +417,7 @@ function ghPut(db,sha,message){
     return r.json().catch(function(){return {}}).then(function(j){return {ok:r.ok,status:r.status,json:j}})})}
 
 function adoptDb(db){
+  document.body.classList.remove('locked');
   S.members=(db.members||[]).map(function(m){return fixMember(m,m.id)});
   S.board={date:(db.board&&db.board.date)||'',seats:Object.assign({},(db.board&&db.board.seats)||{})};
   S.history=Array.isArray(db.history)?db.history:[];
@@ -909,8 +913,9 @@ function fixMember(d,id){
 function load(){
   return ghGet().then(function(r){remote=r;adoptDb(r.db);$('#disc').hidden=false}).catch(function(e){
     S.conn='off';S.loaded=true;refresh();
-    if(e&&e.auth)openSetup(e.message);else toast('Could not load the board. Check your connection.')})}
+    if(e&&e.auth)openSetup(e.message);else{document.body.classList.remove('locked');toast('Could not load the board. Check your connection.')}})}
 function openSetup(msg){
+  document.body.classList.add('locked');
   var old=$('#gate');if(old){var er=$('#gateErr');if(er&&msg)er.textContent=msg;return}
   var g=document.createElement('div');g.className='gate';g.id='gate';
   g.innerHTML='<form id="gateForm"><h2>Festive Board</h2>'+
