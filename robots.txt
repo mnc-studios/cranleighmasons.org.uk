@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /festiveBoard/
+Disallow: /festive-board/seating/
+
+Sitemap: https://cranleighmasons.org.uk/sitemap.xml
