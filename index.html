@@ -1,340 +1,162 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cranleigh Lodge No.3445 – Freemasons in Cranleigh, Surrey</title>
-<meta name="description" content="Cranleigh Lodge No. 3445, Province of Surrey, has met in Cranleigh since 1910. Find out what Freemasonry is, what the lodge does for the community, and how to get in touch about joining.">
-<meta property="og:title" content="Cranleigh Lodge No.3445 – Freemasons in Cranleigh, Surrey">
-<meta property="og:description" content="Cranleigh Lodge No. 3445, Province of Surrey. Learn about Freemasonry and how to enquire about joining.">
+<title>Cranleigh Lodge No. 3445 — Freemasons in Cranleigh, Surrey</title>
+<meta name="description" content="Cranleigh Lodge No. 3445, Province of Surrey, has met in Cranleigh since 1910. Learn what Freemasonry is, what the lodge does for the community, and how to enquire about joining.">
+<link rel="canonical" href="https://cranleighmasons.org.uk/">
+<meta property="og:title" content="Cranleigh Lodge No. 3445 — Freemasons in Cranleigh, Surrey">
+<meta property="og:description" content="A Masonic lodge in Cranleigh since 1910. Province of Surrey, working under the United Grand Lodge of England.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://cranleighmasons.org.uk/images/Cranleigh-Lodge.gif">
-<link rel="icon" href="images/icono.png">
+<meta property="og:url" content="https://cranleighmasons.org.uk/">
+<meta property="og:image" content="https://cranleighmasons.org.uk/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="icon" sizes="32x32" href="/images/favicon-32.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="/images/inside-masonic-lodge.jpg" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..650;1,9..144,400..600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+<link rel="stylesheet" href="/assets/css/site.css">
 
-  :root {
-    --navy: #1a2744;
-    --navy-dark: #111a30;
-    --navy-mid: #223060;
-    --blue: #2d4a8a;
-    --gold: #c9a84c;
-    --gold-light: #e0bc6e;
-    --white: #ffffff;
-    --paper: #f4f6fa;
-    --ink: #1a2744;
-    --body: #3d4966;
-    --rule: rgba(26,39,68,0.14);
-    --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
-    --sans: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-    --nav-h: 76px;
-    --wrap: 1180px;
-    --gutter: clamp(1.25rem, 5vw, 4rem);
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Cranleigh Lodge No. 3445",
+  "alternateName": "Cranleigh Masons",
+  "url": "https://cranleighmasons.org.uk/",
+  "logo": "https://cranleighmasons.org.uk/images/crest.png",
+  "email": "info@cranleighmasons.org.uk",
+  "foundingDate": "1910",
+  "areaServed": "Cranleigh, Surrey, England",
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Provincial Grand Lodge of Surrey",
+    "url": "https://surreyfreemasons.org.uk/"
   }
-
-  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-  body { font-family: var(--sans); font-size: 1.0625rem; line-height: 1.7; color: var(--body); background: var(--white); overflow-x: hidden; }
-  img { max-width: 100%; display: block; }
-  a { color: inherit; }
-  h1, h2, h3 { font-family: var(--serif); font-weight: 500; color: var(--ink); line-height: 1.12; letter-spacing: -0.01em; font-variation-settings: "opsz" 96; }
-  :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
-  .skip { position: absolute; left: -999px; top: 0; background: var(--gold); color: var(--navy-dark); padding: .6rem 1rem; z-index: 999; font-weight: 600; }
-  .skip:focus { left: 0; }
-  .wrap { width: 100%; max-width: calc(var(--wrap) + var(--gutter) * 2); margin: 0 auto; padding: 0 var(--gutter); }
-
-  /* ── BUTTONS ── */
-  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; font-family: var(--sans); font-size: .9rem; font-weight: 600; letter-spacing: .04em; text-decoration: none; padding: .95rem 1.8rem; border: 1.5px solid transparent; border-radius: 2px; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
-  .btn-gold { background: var(--gold); color: var(--navy-dark); }
-  .btn-gold:hover { background: var(--gold-light); }
-  .btn-navy { background: var(--navy); color: var(--white); }
-  .btn-navy:hover { background: var(--blue); }
-  .btn-ghost { border-color: rgba(255,255,255,.55); color: var(--white); background: transparent; }
-  .btn-ghost:hover { border-color: var(--gold-light); color: var(--gold-light); }
-  .link-arrow { display: inline-flex; gap: .5rem; align-items: center; font-weight: 600; color: var(--navy); text-decoration: none; border-bottom: 2px solid var(--gold); padding-bottom: 2px; }
-  .link-arrow:hover { color: var(--blue); }
-
-  /* ── NAV ── */
-  .site-nav { position: sticky; top: 0; z-index: 100; height: var(--nav-h); background: var(--white); border-bottom: 1px solid var(--rule); }
-  .site-nav .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
-  /* logo.png has wide transparent margins: crop to the lettering (64,92 → 831,146 of 911x232) */
-  .brand { --s: .4; display: block; position: relative; overflow: hidden; width: calc(767px * var(--s)); height: calc(54px * var(--s)); flex: none; }
-  .brand img { position: absolute; max-width: none; height: auto; width: calc(911px * var(--s)); left: calc(-64px * var(--s)); top: calc(-92px * var(--s)); filter: brightness(.72) saturate(1.15); }
-  .nav-links { display: flex; gap: 2.2rem; list-style: none; margin-left: auto; }
-  .nav-links a { position: relative; font-size: .88rem; font-weight: 500; letter-spacing: .03em; text-decoration: none; color: var(--navy); padding: .4rem 0; }
-  .nav-links a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform .25s; }
-  .nav-links a:hover::after, .nav-links a.active::after { transform: scaleX(1); }
-  .nav-cta { padding: .7rem 1.3rem; font-size: .85rem; }
-  .burger { display: none; width: 44px; height: 44px; background: none; border: 1px solid var(--rule); border-radius: 2px; cursor: pointer; align-items: center; justify-content: center; flex-direction: column; gap: 5px; }
-  .burger span { width: 20px; height: 2px; background: var(--navy); display: block; }
-  .mobile-menu { display: none; background: var(--white); border-bottom: 1px solid var(--rule); padding: .5rem var(--gutter) 1.25rem; position: sticky; top: var(--nav-h); z-index: 99; }
-  .mobile-menu.open { display: block; }
-  .mobile-menu a { display: block; padding: .9rem 0; border-bottom: 1px solid var(--rule); text-decoration: none; color: var(--navy); font-weight: 500; }
-  .mobile-menu a:last-child { border: none; }
-
-  /* ── VIEWS ── */
-  .page { display: none; }
-  .page.active { display: block; animation: view-in .35s ease both; }
-  @keyframes view-in { from { opacity: 0; } to { opacity: 1; } }
-
-  /* ── SHARED BLOCKS ── */
-  .chequer { height: 16px; background: repeating-conic-gradient(var(--navy-dark) 0 25%, var(--gold) 0 50%) 0 0 / 16px 16px; }
-  .section { padding: clamp(4rem, 9vw, 7.5rem) 0; }
-  .section-paper { background: var(--paper); }
-  .kicker { font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--blue); margin-bottom: 1rem; }
-  .h-xl { font-size: clamp(2.2rem, 4.6vw, 3.9rem); }
-  .h-lg { font-size: clamp(1.8rem, 3.2vw, 2.6rem); }
-  .lead { font-size: 1.2rem; line-height: 1.65; color: var(--body); max-width: 60ch; }
-  .prose p { margin-bottom: 1.15rem; max-width: 66ch; }
-
-  .page-head { background: var(--navy-dark); color: var(--white); padding: clamp(3.5rem, 8vw, 6rem) 0 clamp(3rem, 7vw, 5rem); position: relative; overflow: hidden; }
-  .page-head h1 { color: var(--white); font-size: clamp(2.6rem, 6vw, 4.8rem); max-width: 16ch; }
-  .page-head p { margin-top: 1.1rem; font-family: var(--serif); font-style: italic; font-size: 1.3rem; color: rgba(255,255,255,.78); }
-  .page-head .gold-rule { width: 64px; height: 3px; background: var(--gold); margin-bottom: 1.6rem; }
-
-  .quote { max-width: 62rem; }
-  .quote blockquote { border-left: 3px solid var(--gold); padding-left: clamp(1.25rem, 3vw, 2.25rem); }
-  .quote p { font-family: var(--serif); font-size: clamp(1.35rem, 2.6vw, 2rem); line-height: 1.45; font-weight: 400; color: var(--white); font-variation-settings: "opsz" 48; }
-  .quote cite { display: block; margin-top: 1.5rem; font-style: normal; font-size: .85rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-light); }
-  .quote-band { background: var(--navy); padding: clamp(3.5rem, 8vw, 6rem) 0; }
-
-  /* ── HOME: HERO ── */
-  .hero { position: relative; background: var(--navy-dark); color: var(--white); min-height: min(86vh, 800px); display: flex; align-items: center; overflow: hidden; }
-  .hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 36%; }
-  .hero::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(17,26,48,.96) 0%, rgba(17,26,48,.86) 42%, rgba(17,26,48,.35) 100%); }
-  .hero .wrap { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3rem; align-items: center; padding-top: 4rem; padding-bottom: 4rem; }
-  .hero-tag { display: flex; align-items: center; gap: 1rem; font-size: .8rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 1.8rem; }
-  .hero-tag::before { content: ''; width: 44px; height: 2px; background: var(--gold); }
-  .hero h1 { color: var(--white); font-size: clamp(3.1rem, 8vw, 6.4rem); font-weight: 450; line-height: 1; max-width: 11ch; }
-  .hero h1 em { display: block; font-style: italic; color: var(--gold-light); font-weight: 400; }
-  .hero-motto { margin-top: 2rem; font-family: var(--serif); font-size: 1.35rem; color: rgba(255,255,255,.88); }
-  .hero-motto span { font-style: italic; }
-  .hero-motto small { display: block; margin-top: .2rem; font-family: var(--sans); font-size: .95rem; color: rgba(255,255,255,.7); }
-  .hero-btns { margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap; }
-  .crest { background: var(--white); padding: 14px; border: 2px solid var(--gold); width: 232px; }
-  .crest img { width: 100%; height: auto; }
-  .crest-caption { margin-top: .9rem; text-align: center; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; color: rgba(255,255,255,.72); }
-  .rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
-  .rise.d1 { animation-delay: .08s; } .rise.d2 { animation-delay: .18s; } .rise.d3 { animation-delay: .3s; } .rise.d4 { animation-delay: .42s; }
-  @keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
-
-  /* facts */
-  .facts { background: var(--navy-dark); color: var(--white); }
-  .facts ul { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); }
-  .facts li { padding: 2.2rem 1.5rem 2.2rem 0; border-left: 1px solid rgba(255,255,255,.16); padding-left: 1.75rem; }
-  .facts li:first-child { border-left: none; padding-left: 0; }
-  .facts b { display: block; font-family: var(--serif); font-weight: 450; font-size: clamp(2.3rem, 4.2vw, 3.4rem); line-height: 1; color: var(--gold-light); font-variant-numeric: lining-nums; }
-  .facts span { display: block; margin-top: .6rem; font-size: .88rem; letter-spacing: .06em; color: rgba(255,255,255,.78); }
-
-  /* affiliations */
-  .affil { border-bottom: 1px solid var(--rule); }
-  .affil .wrap { display: flex; align-items: center; gap: 2.5rem; padding-top: 1.6rem; padding-bottom: 1.6rem; flex-wrap: wrap; }
-  .affil p { font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: var(--body); }
-  .affil a { display: block; }
-  .affil img { height: 46px; width: auto; }
-
-  /* intro */
-  .intro-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(2.5rem, 7vw, 6rem); align-items: start; }
-  .intro-grid .h-xl em { font-style: italic; color: var(--blue); }
-  .intro-side { display: grid; gap: 1.5rem; justify-items: start; }
-  .intro-side img { width: 120px; margin-bottom: .5rem; }
-
-  /* principles */
-  .principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); margin-top: 3.5rem; }
-  .principle { border-top: 3px solid var(--navy); padding-top: 1.6rem; }
-  .principle .n { font-family: var(--serif); font-size: 1rem; font-weight: 600; letter-spacing: .12em; color: var(--blue); }
-  .principle h3 { font-size: 1.9rem; margin: .7rem 0 1rem; }
-  .principle p { max-width: 36ch; }
-
-  /* cta band */
-  .cta-band { background: var(--navy-dark); color: var(--white); padding: clamp(3.5rem, 8vw, 6rem) 0; }
-  .cta-band .wrap { display: grid; grid-template-columns: 1fr auto; gap: 2.5rem; align-items: center; }
-  .cta-band h2 { color: var(--white); font-size: clamp(2.2rem, 4.4vw, 3.4rem); }
-  .cta-band p { margin-top: 1rem; color: rgba(255,255,255,.82); max-width: 52ch; font-size: 1.1rem; }
-
-  /* ── FREEMASONRY ── */
-  .doc-grid { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: clamp(2.5rem, 7vw, 6rem); align-items: start; }
-  .toc { position: sticky; top: calc(var(--nav-h) + 2rem); }
-  .toc h2 { font-family: var(--sans); font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--blue); margin-bottom: 1rem; font-weight: 600; }
-  .toc ol { list-style: none; border-left: 1px solid var(--rule); }
-  .toc button { display: block; width: 100%; text-align: left; background: none; border: none; border-left: 2px solid transparent; margin-left: -1px; padding: .55rem 0 .55rem 1rem; font: inherit; font-size: .95rem; line-height: 1.35; color: var(--body); cursor: pointer; }
-  .toc button:hover { color: var(--navy); }
-  .toc button.on { border-left-color: var(--gold); color: var(--navy); font-weight: 600; }
-  .doc section { padding: 0 0 2.75rem; scroll-margin-top: calc(var(--nav-h) + 1.5rem); }
-  .doc h2 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); margin-bottom: 1.1rem; }
-  .doc p { margin-bottom: 1.1rem; max-width: 68ch; }
-  .source-note { font-size: .9rem; color: var(--body); border-top: 1px solid var(--rule); padding-top: 1.5rem; max-width: 68ch; }
-
-  /* ── LODGE ── */
-  .who { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(2.5rem, 7vw, 6rem); align-items: center; }
-  .who .crest { justify-self: center; background: var(--paper); border-color: var(--gold); }
-  .affil-row { display: flex; gap: 2rem; align-items: center; margin-top: 2rem; flex-wrap: wrap; }
-  .affil-row img { height: 52px; width: auto; }
-  .timeline { margin-top: 3rem; }
-  .era { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); padding: 2.75rem 0; border-top: 1px solid var(--rule); }
-  .era-label { font-family: var(--serif); font-size: clamp(1.7rem, 3vw, 2.4rem); color: var(--navy); line-height: 1.05; align-self: start; position: sticky; top: calc(var(--nav-h) + 1.5rem); }
-  .era-label::after { content: ''; display: block; width: 36px; height: 3px; background: var(--gold); margin-top: .9rem; }
-  .era-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 320px); gap: clamp(1.5rem, 4vw, 3rem); align-items: start; }
-  .era-body p { margin-bottom: 1.1rem; }
-  .era-body figure img { width: 100%; height: auto; border-radius: 2px; }
-  .era-body figcaption { margin-top: .6rem; font-size: .85rem; color: var(--body); }
-
-  /* ── FAQ ── */
-  .faq-grid { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: clamp(2.5rem, 7vw, 6rem); align-items: start; }
-  .faq-aside { position: sticky; top: calc(var(--nav-h) + 2rem); }
-  .faq-aside p { margin: 1rem 0 1.75rem; max-width: 34ch; }
-  details.faq { border-bottom: 1px solid var(--rule); }
-  details.faq:first-of-type { border-top: 1px solid var(--rule); }
-  details.faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1.5rem 0; font-family: var(--serif); font-size: 1.3rem; line-height: 1.3; color: var(--ink); font-variation-settings: "opsz" 36; }
-  details.faq summary::-webkit-details-marker { display: none; }
-  details.faq summary::after { content: ''; flex: none; width: 14px; height: 14px; background: linear-gradient(var(--gold), var(--gold)) center/100% 2px no-repeat, linear-gradient(var(--gold), var(--gold)) center/2px 100% no-repeat; transition: transform .25s; }
-  details.faq[open] summary::after { transform: rotate(45deg); }
-  details.faq summary:hover { color: var(--blue); }
-  details.faq p { padding: 0 3rem 1.6rem 0; max-width: 62ch; }
-
-  /* ── CONTACT ── */
-  .contact-grid { display: grid; grid-template-columns: 1fr 1.15fr; }
-  .contact-side { background: var(--navy-dark); color: var(--white); padding: clamp(3rem, 7vw, 5.5rem) var(--gutter) clamp(3rem, 7vw, 5.5rem) max(var(--gutter), calc((100vw - var(--wrap)) / 2)); }
-  .contact-side h2 { color: var(--white); font-size: clamp(2rem, 3.6vw, 3rem); }
-  .contact-side p { color: rgba(255,255,255,.84); margin-top: 1.1rem; max-width: 40ch; }
-  .contact-side .mail { display: inline-block; margin-top: 2rem; font-family: var(--serif); font-size: clamp(1.15rem, 2.2vw, 1.5rem); color: var(--gold-light); text-decoration: none; border-bottom: 2px solid var(--gold); padding-bottom: 3px; word-break: break-all; }
-  .contact-side .mail:hover { color: var(--white); }
-  .contact-side .affil-row { margin-top: 3rem; }
-  .contact-side .affil-row a { background: var(--white); padding: 8px 12px; display: block; }
-  .contact-side .affil-row img { height: 40px; }
-  .contact-form-wrap { padding: clamp(3rem, 7vw, 5.5rem) max(var(--gutter), calc((100vw - var(--wrap)) / 2)) clamp(3rem, 7vw, 5.5rem) clamp(2rem, 6vw, 5rem); background: var(--paper); }
-  .contact-form-wrap h2 { font-size: 1.9rem; margin-bottom: 1.75rem; }
-  .field { margin-bottom: 1.35rem; }
-  .field label { display: block; font-size: .85rem; font-weight: 600; letter-spacing: .04em; color: var(--navy); margin-bottom: .45rem; }
-  .field input, .field textarea { width: 100%; font: inherit; color: var(--ink); background: var(--white); border: 1px solid #aab4cc; border-radius: 2px; padding: .8rem .9rem; }
-  .field input:focus, .field textarea:focus { outline: 3px solid var(--gold); outline-offset: 0; border-color: var(--navy); }
-  .field textarea { min-height: 140px; resize: vertical; }
-  .field .err { display: none; margin-top: .4rem; font-size: .88rem; color: #9b1c1c; }
-  .field.bad .err { display: block; }
-  .field.bad input { border-color: #9b1c1c; }
-  .form-note { font-size: .9rem; margin-bottom: 1.4rem; max-width: 52ch; }
-  .form-status { margin-top: 1.25rem; padding: 1rem 1.2rem; border-left: 3px solid var(--gold); background: var(--white); display: none; }
-  .form-status.show { display: block; }
-
-  /* ── FOOTER ── */
-  footer { background: var(--navy-dark); color: rgba(255,255,255,.78); padding: 3.5rem 0 2.5rem; }
-  .foot-grid { display: flex; justify-content: space-between; gap: 2.5rem; flex-wrap: wrap; align-items: flex-start; }
-  .foot-brand .brand { --s: .36; }
-  .foot-brand .brand img { filter: brightness(0) invert(1); opacity: .9; }
-  .foot-brand p { margin-top: 1rem; font-size: .95rem; max-width: 30ch; }
-  .foot-links { list-style: none; display: grid; gap: .5rem; }
-  .foot-links a { text-decoration: none; font-size: .95rem; color: rgba(255,255,255,.82); }
-  .foot-links a:hover { color: var(--gold-light); }
-  .foot-contact a { color: var(--gold-light); text-decoration: none; border-bottom: 1px solid var(--gold); }
-  .foot-bottom { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.16); font-size: .85rem; color: rgba(255,255,255,.7); }
-
-  /* ── RESPONSIVE ── */
-  @media (max-width: 960px) {
-    .nav-links, .nav-cta { display: none; }
-    .site-nav .brand { --s: .34; }
-    .burger { display: flex; margin-left: auto; }
-    .hero .wrap { grid-template-columns: 1fr; }
-    .crest-wrap { display: none; }
-    .facts ul { grid-template-columns: repeat(2, 1fr); }
-    .facts li:nth-child(3) { border-left: none; padding-left: 0; }
-    .intro-grid, .who, .faq-grid, .doc-grid, .contact-grid { grid-template-columns: 1fr; }
-    .principles { grid-template-columns: 1fr; gap: 2.5rem; }
-    .cta-band .wrap { grid-template-columns: 1fr; }
-    .toc, .faq-aside { position: static; }
-    .toc { display: none; }
-    .era { grid-template-columns: 1fr; gap: 1rem; }
-    .era-label { position: static; }
-    .era-body { grid-template-columns: 1fr; }
-    .contact-side, .contact-form-wrap { padding-left: var(--gutter); padding-right: var(--gutter); }
-    .who .crest { justify-self: start; }
-  }
-  @media (max-width: 520px) {
-    body { font-size: 1rem; }
-    .hero { min-height: auto; }
-    .hero-btns .btn { width: 100%; }
-    details.faq summary { font-size: 1.15rem; }
-    details.faq p { padding-right: 0; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    *, *::before, *::after { animation: none !important; transition: none !important; }
-  }
-</style>
+}
+</script>
+<!-- TODO(lodge): add "address" (streetAddress, addressLocality, postalCode) to the JSON-LD above once the meeting venue address is confirmed. -->
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
+<!-- ═══ HEADER ═══ -->
 <header class="site-nav">
   <div class="wrap">
-    <a class="brand" href="#/home" aria-label="Cranleigh Masons – home"><img src="images/logo.png" alt="Cranleigh Masons"></a>
+    <a class="brand" href="/" aria-label="Cranleigh Lodge, home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 20 L12 5 L21 20"/>
+          <path d="M3 20 L21 5"/>
+          <circle cx="12" cy="5" r="0.9" fill="currentColor"/>
+          <path d="M9 15 h6"/>
+        </svg>
+      </span>
+      <span class="brand-text"><b>Cranleigh Lodge</b><span>No. 3445</span></span>
+    </a>
     <nav aria-label="Main">
       <ul class="nav-links">
-        <li><a href="#/home" data-page="home">Home</a></li>
-        <li><a href="#/freemasonry" data-page="freemasonry">Freemasonry</a></li>
-        <li><a href="#/lodge" data-page="lodge">Cranleigh Lodge</a></li>
-        <li><a href="#/faqs" data-page="faqs">FAQs</a></li>
-        <li><a href="festiveBoard/">Festive Board</a></li>
+        <li><a href="/" aria-current="page">Home</a></li>
+        <li><a href="/freemasonry/">Freemasonry</a></li>
+        <li><a href="/lodge/">The Lodge</a></li>
+        <li><a href="/joining/">Joining</a></li>
+        <li><a href="/faqs/">FAQs</a></li>
+        <li><a href="/festive-board/">Festive Board</a></li>
       </ul>
     </nav>
-    <a class="btn btn-gold nav-cta" href="#/contact">Contact us</a>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    <a class="btn btn-gold nav-cta" href="/contact/">Contact us</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>
-<div class="mobile-menu" id="mobileMenu">
-  <a href="#/home">Home</a>
-  <a href="#/freemasonry">Freemasonry</a>
-  <a href="#/lodge">Cranleigh Lodge</a>
-  <a href="#/faqs">FAQs</a>
-  <a href="festiveBoard/">Festive Board</a>
-  <a href="#/contact">Contact us</a>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true" hidden>
+  <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+  </button>
+  <nav aria-label="Mobile">
+    <ul class="mobile-menu-links">
+      <li><a href="/" aria-current="page">Home</a></li>
+      <li><a href="/freemasonry/">Freemasonry</a></li>
+      <li><a href="/lodge/">The Lodge</a></li>
+      <li><a href="/joining/">Joining</a></li>
+      <li><a href="/faqs/">FAQs</a></li>
+      <li><a href="/festive-board/">Festive Board</a></li>
+      <li><a href="/contact/">Contact</a></li>
+    </ul>
+  </nav>
+  <p class="mobile-menu-foot">Enquiries<br><a href="mailto:info@cranleighmasons.org.uk">info@cranleighmasons.org.uk</a></p>
 </div>
 
 <main id="main" tabindex="-1">
 
-<!-- ══════════ HOME ══════════ -->
-<div id="page-home" class="page active">
-
-  <section class="hero">
-    <img class="hero-img" src="images/inside-masonic-lodge.jpg" alt="Inside the lodge room at Cranleigh: the chequered floor and the lodge banner behind the Master's chair">
+  <!-- ═══ HERO (arch reveal) ═══ -->
+  <section class="hero" aria-label="Welcome">
+    <div class="hero-arch" aria-hidden="true">
+      <div class="arch-frame">
+        <img class="arch-img" src="/images/inside-masonic-lodge.jpg" alt="" width="2000" height="1333" fetchpriority="high">
+        <svg class="arch-outline" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <path d="M 1 100 L 1 50 A 49 50 0 0 1 99 50 L 99 100"/>
+        </svg>
+      </div>
+    </div>
     <div class="wrap">
       <div>
-        <p class="hero-tag rise">Province of Surrey · Lodge No. 3445</p>
-        <h1 class="rise d1">Welcome to <em>Cranleigh Lodge</em></h1>
-        <p class="hero-motto rise d2"><span>Festina Lente</span><small>'Make haste slowly'</small></p>
-        <div class="hero-btns rise d3">
-          <a class="btn btn-gold" href="#/freemasonry">Discover Freemasonry</a>
-          <a class="btn btn-ghost" href="#/contact">Get in touch</a>
+        <p class="hero-tag">Province of Surrey &nbsp;·&nbsp; Lodge No. 3445</p>
+        <h1>
+          <span class="word" style="--d:.05s">Welcome</span>
+          <span class="word" style="--d:.18s">to</span>
+          <span class="word" style="--d:.34s">Cranleigh</span>
+          <span class="word" style="--d:.5s">Lodge</span>
+          <em>
+            <span class="word gold" style="--d:.9s">Festina</span>
+            <span class="word gold" style="--d:1.05s">Lente</span>
+          </em>
+        </h1>
+        <p class="hero-motto"><small>'Make haste slowly'</small></p>
+        <div class="hero-btns">
+          <a class="btn btn-gold" href="/joining/">Thinking of joining?</a>
+          <a class="btn btn-ghost" href="/freemasonry/">What is Freemasonry?</a>
         </div>
       </div>
-      <div class="crest-wrap rise d4">
-        <div class="crest"><img src="images/Cranleigh-Lodge.gif" alt="Cranleigh Lodge No. 3445 crest"></div>
-        <p class="crest-caption">Est. 1910</p>
+      <div class="crest-wrap">
+        <div class="crest"><img src="/images/Cranleigh-Lodge.gif" alt="Cranleigh Lodge No. 3445 crest" width="232" height="232"></div>
+        <p class="crest-caption">Consecrated 1910</p>
       </div>
     </div>
   </section>
-  <div class="chequer" aria-hidden="true"></div>
+  <div class="chequer-wave" aria-hidden="true"></div>
 
+  <!-- ═══ FACTS (odometer) ═══ -->
   <section class="facts" aria-label="The lodge at a glance">
     <div class="wrap">
       <ul>
-        <li><b>1910</b><span>Year consecrated</span></li>
-        <li><b>3445</b><span>Lodge number</span></li>
-        <li><b>48</b><span>Members, approximately</span></li>
-        <li><b>2010</b><span>Centenary celebrated</span></li>
+        <li><b data-count="1910">1910</b><span>Year consecrated</span></li>
+        <li><b data-count="3445">3445</b><span>Lodge number</span></li>
+        <li><b data-count="48">48</b><span>Members, approximately</span></li>
+        <li><b data-count="2010">2010</b><span>Centenary celebrated</span></li>
       </ul>
     </div>
   </section>
 
+  <!-- ═══ AFFILIATIONS ═══ -->
   <section class="affil" aria-label="Governing bodies">
     <div class="wrap">
       <p>Working under</p>
-      <a href="https://www.ugle.org.uk/" target="_blank" rel="noopener"><img src="images/UGLE.png" alt="United Grand Lodge of England"></a>
-      <a href="https://surreyfreemasons.org.uk/" target="_blank" rel="noopener"><img src="images/Provincial-Grand-Lodge-of-Surrey.png" alt="Provincial Grand Lodge of Surrey"></a>
+      <a href="https://www.ugle.org.uk/" target="_blank" rel="noopener"><img src="/images/UGLE.png" alt="United Grand Lodge of England" width="138" height="46" loading="lazy"></a>
+      <a href="https://surreyfreemasons.org.uk/" target="_blank" rel="noopener"><img src="/images/Provincial-Grand-Lodge-of-Surrey.png" alt="Provincial Grand Lodge of Surrey" width="46" height="46" loading="lazy"></a>
     </div>
   </section>
 
+  <!-- ═══ INTRO ═══ -->
   <section class="section">
     <div class="wrap intro-grid">
       <div>
@@ -342,30 +164,57 @@
         <h2 class="h-xl">A moral code. A study in the art of life. <em>A way of life.</em></h2>
       </div>
       <div class="intro-side">
-        <img src="images/stone-G.png" alt="The Square and Compasses with the letter G, carved in stone">
-        <p class="lead">Our goal is to provide a positive insight into what Freemasonry has to offer. Within these pages you will find out about Freemasonry in general, about Cranleigh Freemasons and the Province of Surrey.</p>
-        <a class="link-arrow" href="#/freemasonry">What is Freemasonry? <span aria-hidden="true">→</span></a>
+        <img src="/images/stone-G.png" alt="The Square and Compasses with the letter G, carved in stone" width="120" height="120" loading="lazy">
+        <p class="lead">Our aim is to give a plain-spoken insight into what Freemasonry has to offer. These pages explain Freemasonry in general, Cranleigh Lodge in particular, and how an enquiry into joining works.</p>
+        <a class="link-arrow" href="/freemasonry/">What is Freemasonry?
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8 h10 M9 4 l4 4 -4 4"/></svg>
+        </a>
       </div>
     </div>
   </section>
 
+  <!-- ═══ PRINCIPLES (pillars) ═══ -->
   <section class="section section-paper">
     <div class="wrap">
       <p class="kicker">Our principles</p>
       <h2 class="h-lg">The fraternity is based on three principles</h2>
       <div class="principles">
         <article class="principle">
-          <span class="n">01</span>
+          <span class="pillar" aria-hidden="true">
+            <svg viewBox="0 0 44 110">
+              <path class="draw" d="M8 12 H36 M10 18 H34 M10 18 V96 M34 18 V96 M8 102 H36 M6 108 H38"/>
+              <line class="draw" x1="14" y1="24" x2="14" y2="92"/>
+              <line class="draw" x1="22" y1="24" x2="22" y2="92"/>
+              <line class="draw" x1="30" y1="24" x2="30" y2="92"/>
+            </svg>
+          </span>
+          <span class="n">The first</span>
           <h3>Brotherly Love</h3>
           <p>Every true Freemason will show tolerance and respect for the opinions of others and behave with kindness and understanding to his fellow man.</p>
         </article>
         <article class="principle">
-          <span class="n">02</span>
+          <span class="pillar" aria-hidden="true">
+            <svg viewBox="0 0 44 110">
+              <path class="draw" d="M8 12 H36 M10 18 H34 M10 18 V96 M34 18 V96 M8 102 H36 M6 108 H38"/>
+              <line class="draw" x1="14" y1="24" x2="14" y2="92"/>
+              <line class="draw" x1="22" y1="24" x2="22" y2="92"/>
+              <line class="draw" x1="30" y1="24" x2="30" y2="92"/>
+            </svg>
+          </span>
+          <span class="n">The second</span>
           <h3>Relief</h3>
           <p>Freemasons are taught to practise charity, and to care not only for their own, but also for the community as a whole, both by charitable giving and voluntary efforts and works.</p>
         </article>
         <article class="principle">
-          <span class="n">03</span>
+          <span class="pillar" aria-hidden="true">
+            <svg viewBox="0 0 44 110">
+              <path class="draw" d="M8 12 H36 M10 18 H34 M10 18 V96 M34 18 V96 M8 102 H36 M6 108 H38"/>
+              <line class="draw" x1="14" y1="24" x2="14" y2="92"/>
+              <line class="draw" x1="22" y1="24" x2="22" y2="92"/>
+              <line class="draw" x1="30" y1="24" x2="30" y2="92"/>
+            </svg>
+          </span>
+          <span class="n">The third</span>
           <h3>Truth</h3>
           <p>Freemasons strive for truth, requiring high moral standards and aiming to achieve them in their own lives.</p>
         </article>
@@ -373,365 +222,93 @@
     </div>
   </section>
 
+  <!-- ═══ QUOTE (reading) ═══ -->
   <section class="quote-band">
     <div class="wrap quote">
       <blockquote>
-        <p>The purpose of Freemasonry is the self development of the individual as an independent, thinking, ethical, compassionate man of integrity. It is often said ‘Freemasonry takes good men and makes them better.’ That is true — it also gives us great friendships with people we know we can trust.</p>
+        <p>The purpose of Freemasonry is the self-development of the individual as an independent, thinking, ethical, compassionate man of integrity. It is often said 'Freemasonry takes good men and makes them better.' That is true — it also gives us great friendships with people we know we can trust.</p>
         <cite>Member, Cranleigh Lodge</cite>
       </blockquote>
     </div>
   </section>
 
+  <!-- ═══ JOINING TEASER ═══ -->
+  <section class="section">
+    <div class="wrap">
+      <p class="kicker">How a visit works</p>
+      <h2 class="h-lg">From a first enquiry to initiation, in five unhurried steps</h2>
+      <p class="lead" style="margin-top:1.25rem">An enquiry is just the start of a conversation. There is no pressure and no cost until much later on.</p>
+      <p style="margin-top:2rem">
+        <a class="link-arrow" href="/joining/">See the full joining journey
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8 h10 M9 4 l4 4 -4 4"/></svg>
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══ CTA BAND ═══ -->
   <section class="cta-band">
     <div class="wrap">
       <div>
-        <h2>Inspired?</h2>
-        <p>If you feel that you have the qualities that make a good Mason, contact us for more information.</p>
+        <h2>Thinking of joining?</h2>
+        <p>If you feel that you have the qualities that make a good Mason, write to us and we will be happy to answer your questions.</p>
       </div>
-      <a class="btn btn-gold" href="#/contact">Contact us</a>
+      <a class="btn btn-gold" href="/contact/">Contact us</a>
     </div>
   </section>
-</div>
-
-<!-- ══════════ FREEMASONRY ══════════ -->
-<div id="page-freemasonry" class="page">
-  <section class="page-head">
-    <div class="wrap">
-      <div class="gold-rule"></div>
-      <h1>About Freemasonry</h1>
-      <p>An approach to life</p>
-    </div>
-  </section>
-  <div class="chequer" aria-hidden="true"></div>
-
-  <section class="section">
-    <div class="wrap doc-grid">
-      <aside class="toc" aria-label="On this page">
-        <h2>On this page</h2>
-        <ol id="toc"></ol>
-      </aside>
-      <div class="doc" id="doc">
-
-        <section>
-          <h2>What is Freemasonry?</h2>
-          <p>Freemasonry teaches moral lessons and self-knowledge through participation in a progression of allegorical two-part plays, which are learnt by heart and performed within each Lodge.</p>
-          <p>Freemasonry offers its members an approach to life which seeks to reinforce thoughtfulness for others, kindness in the community, honesty in business, courtesy in society and fairness in all things. Members are urged to regard the interests of the family as paramount but importantly Freemasonry also teaches and practices concern for people, care for the less fortunate and help for those in need.</p>
-        </section>
-
-        <section>
-          <h2>Why do people join and remain members?</h2>
-          <p>People become Freemasons for a variety of reasons, some as the result of family tradition, others upon the introduction of a friend or out of a curiosity to know what it is all about.</p>
-          <p>Those who become active members and who grow in Freemasonry do so principally because they enjoy it. They enjoy the challenges and fellowship that Freemasonry offers. Participation in the dramatic presentation of moral lessons and in the working of a Lodge provides a member with a unique opportunity to learn more about himself and encourages him to live in such a way that he will always be in search of becoming a better man.</p>
-          <p>Each Freemason is required to learn and show humility through initiation. Then, by progression through a series of degrees he gains insight into increasingly complex moral and philosophical concepts, and accepts a variety of challenges and responsibilities which are both stimulating and rewarding.</p>
-        </section>
-
-        <section>
-          <h2>What promises do Freemasons take?</h2>
-          <p>New members make solemn promises concerning their conduct in the Lodge and society. These promises are similar to those taken in court or upon entering the Armed Services or many other organisations. Each member also promises to keep confidential the traditional methods of proving he is a Freemason which he would use when visiting a Lodge where he is not known.</p>
-          <p>The much publicised 'traditional penalties' for failure to observe these undertakings were removed from the promises in 1986. They were always symbolic, not literal, and refer only to the pain any decent man should feel at the thought of violating his word. Members also undertake to not make use of their membership for personal gain or advancement.</p>
-        </section>
-
-        <section>
-          <h2>Is Freemasonry a religion?</h2>
-          <p>Freemasonry is not a religion. It has no theology and does not teach any route to salvation. A belief in God, however, is an essential requirement for membership and Freemasonry encourages its members to be active in their own religions as well as in society at large.</p>
-          <p>Although every Lodge meeting is opened and closed with a prayer and its ceremonies reflect the essential truths and moral teachings common to many of the world's great religions, no discussion of religion is permitted in Lodge meetings.</p>
-        </section>
-
-        <section>
-          <h2>Who can join?</h2>
-          <p>Membership is open to men of all faiths who are law-abiding, of good character and who acknowledge a belief in God. Freemasonry is a multi-racial and multi-cultural organisation. It has attracted men of goodwill from all sectors of the community into membership.</p>
-        </section>
-
-        <section>
-          <h2>Is Freemasonry a secret society?</h2>
-          <p>Freemasonry is not a secret society, but Lodge meetings, like meetings of many other social and professional associations, are private occasions open only to members. Freemasons are encouraged to speak openly about their membership, while remembering that they undertake not to use it for their own or anyone else's advancement.</p>
-          <p>The rules and aims of Freemasonry are available to the public. The Masonic Year Book contains the names of all national office-holders and lists of all Lodges with details of their meeting dates and places. Freemason's Hall in London is open to the public and 'open days' are held in many provincial centres.</p>
-        </section>
-
-        <section>
-          <h2>Is Freemasonry involved in politics?</h2>
-          <p>Freemasonry is definitely not a political organisation, it has no political agenda, and discussion of politics is not permitted at Lodge meetings.</p>
-        </section>
-
-        <section>
-          <h2>Is Freemasonry involved in the community?</h2>
-          <p>From its earliest days, Freemasonry has been involved in charitable activities, and since its inception it has provided support for many widows and orphans of Freemasons as well as for others within the community. All monies raised for charity are drawn from amongst Freemasons, their families and friends, while grants and donations are made to Masonic and non-Masonic charities alike.</p>
-          <p>Over the past five years alone Freemasonry has raised more than £75m for a wide range of charitable purposes including those involved in medical research, community care, education and work with young people.</p>
-        </section>
-
-        <p class="source-note">The content of this page is taken from a booklet entitled “Freemasonry: An Approach to Life” issued by the United Grand Lodge of England. Printed copies may be obtained from: The Grand Secretary, United Grand Lodge of England, Freemason's Hall, 60 Great Queen Street, London WC2B 5AZ. Tel: 0207 831 9811.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="quote-band">
-    <div class="wrap quote">
-      <blockquote>
-        <p>The brethren are given certain tasks to take them up the ladder of achievement, until they reach their goal, the Mastership of the lodge, or as far as they want to go. This helps them to reach their potential and round out their characters.</p>
-        <cite>Member, Cranleigh Lodge</cite>
-      </blockquote>
-    </div>
-  </section>
-</div>
-
-<!-- ══════════ LODGE ══════════ -->
-<div id="page-lodge" class="page">
-  <section class="page-head">
-    <div class="wrap">
-      <div class="gold-rule"></div>
-      <h1>Cranleigh Lodge</h1>
-      <p>No. 3445 · Province of Surrey</p>
-    </div>
-  </section>
-  <div class="chequer" aria-hidden="true"></div>
-
-  <section class="section">
-    <div class="wrap who">
-      <div class="prose">
-        <p class="kicker">Who we are</p>
-        <h2 class="h-lg" style="margin-bottom:1.5rem">Cranleigh Lodge No. 3445</h2>
-        <p>Cranleigh Lodge No.3445 is a Masonic lodge situated in the heart of Surrey, working under the United Grand Lodge of England and the Provincial Grand Lodge of Surrey.</p>
-        <p>Our motto, <em>Festina Lente</em>, means 'make haste slowly' or, more colloquially, 'more haste, less speed'.</p>
-        <div class="affil-row">
-          <a href="https://www.ugle.org.uk/" target="_blank" rel="noopener"><img src="images/UGLE.png" alt="United Grand Lodge of England"></a>
-          <a href="https://surreyfreemasons.org.uk/" target="_blank" rel="noopener"><img src="images/Provincial-Grand-Lodge-of-Surrey.png" alt="Provincial Grand Lodge of Surrey"></a>
-        </div>
-      </div>
-      <div class="crest"><img src="images/Cranleigh-Lodge.gif" alt="Cranleigh Lodge No. 3445 crest"></div>
-    </div>
-  </section>
-
-  <section class="section section-paper">
-    <div class="wrap">
-      <p class="kicker">Heritage</p>
-      <h2 class="h-xl" style="max-width:20ch">A brief history of the Cranleigh Lodge No 3445</h2>
-      <p class="lead" style="margin-top:1.75rem">Currently the Cranleigh Lodge has some 48 members and celebrated its Centenary in November 2010. The Lodge can look back on a very successful past; it has been and remains a significant force for good in the community. It has supported many local organisations including Cranleigh Scouts, the Village Hospital, Citizens Advice, CHASE, GUTS, and more recently The Surrey/Sussex Air Ambulance.</p>
-
-      <div class="timeline">
-        <article class="era">
-          <h3 class="era-label">1910s</h3>
-          <div class="era-body">
-            <div>
-              <p>The history begins in 1910 when it was consecrated in the old Village Hall which was its first home. The old Village Hall was situated on the Ewhurst Road and is not to be confused with the current Village Hall which was built in 1933. A very distinguished Church of England clergyman helped to consecrate the Lodge: the Rev Canon Herbert William Turner M.A. The Provincial Grand Master led the Dedication team, The Hon Sir Thomas Bucknill M.P.</p>
-              <p>The first Worshipful Master was W. Bro. Frank Gustavus Naumann, a wealthy local merchant. Two early tragedies beset the Lodge: the Secretary, Fred Hallows died in 1912 and on the 7th May 1915 the British transatlantic passenger liner Lusitania was torpedoed by a German submarine, taking the life of W. Bro. Frank Naumann.</p>
-            </div>
-            <figure><img src="images/old-building.png" alt="The old Village Hall, 1910" loading="lazy"><figcaption>The old Village Hall, 1910</figcaption></figure>
-          </div>
-        </article>
-
-        <article class="era">
-          <h3 class="era-label">1950s</h3>
-          <div class="era-body">
-            <div>
-              <p>In 1953, the Lodge sold the Masonic Hall to the British Legion for £5000 but continued to rent the Hall for £100 per annum. The Lodge and the Legion had reversed roles!</p>
-              <p>Local builder and devoted member Ernest Samuel Warren gave the Lodge the site the present Masonic Hall stands on today in Village Way and laid the foundation stone on 10th November 1954. The new Masonic Hall was opened by the Provincial Grand Master, R.W. Bro. Lieut-Col. H. A. Mann O.B.E. M.C. on 12th October 1955.</p>
-            </div>
-            <figure><img src="images/lodge-building.jpg" alt="Cranleigh Masonic Hall" loading="lazy"><figcaption>Cranleigh Masonic Hall</figcaption></figure>
-          </div>
-        </article>
-
-        <article class="era">
-          <h3 class="era-label">1990s and 2000s</h3>
-          <div class="era-body">
-            <div>
-              <p>In 1997, the Surrey Festival supported the Masonic Foundation for the Sick and Aged and it realized the sum of £7.5 million. The Cranleigh Lodge’s contribution was £41,000, the 11th highest in Surrey. Latterly for the 2008 Surrey Festival the Cranleigh Lodge contributed £11,000 towards a total of £3.6 million raised for the Royal Masonic Institute for Girls and Boys.</p>
-              <p>In 1985 the Lodge decided to retire its existing Banner, gifted to it in 1911. A new Banner was dedicated by the Deputy Provincial Grand Master W. Bro. P. A. Toler on 9th April 1986.</p>
-            </div>
-            <figure><img src="images/lodge-banner.jpg" alt="Cranleigh Lodge Banner" loading="lazy"><figcaption>The Lodge Banner, dedicated 1986</figcaption></figure>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap prose">
-      <p class="kicker">The Lodge</p>
-      <h2 class="h-lg" style="margin-bottom:1.5rem">Life as a member</h2>
-      <p>Each meeting combines the ceremonial work of the lodge, in which members progress through the three degrees, with a Festive Board, a dinner for members and guests.</p>
-      <p>The lodge supports Masonic and non-Masonic charities, including local organisations such as Cranleigh Scouts, the Village Hospital and the Surrey/Sussex Air Ambulance.</p>
-      <p style="margin-top:1.75rem"><a class="btn btn-navy" href="#/contact">Enquire about joining</a></p>
-    </div>
-  </section>
-
-  <section class="quote-band">
-    <div class="wrap quote">
-      <blockquote>
-        <p>Having spent the first few years of my adult life in the Royal Navy I came to appreciate the benefits of mutual support and comradeship. Becoming a Freemason several years later has re-instilled and reinforced those qualities.</p>
-        <cite>Member, Cranleigh Lodge</cite>
-      </blockquote>
-    </div>
-  </section>
-</div>
-
-<!-- ══════════ FAQS ══════════ -->
-<div id="page-faqs" class="page">
-  <section class="page-head">
-    <div class="wrap">
-      <div class="gold-rule"></div>
-      <h1>Frequently asked questions</h1>
-    </div>
-  </section>
-  <div class="chequer" aria-hidden="true"></div>
-
-  <section class="section">
-    <div class="wrap faq-grid">
-      <aside class="faq-aside">
-        <h2 class="h-lg">Thinking of joining?</h2>
-        <p>Still have a question? Get in touch and we will be happy to answer it.</p>
-        <a class="btn btn-navy" href="#/contact">Contact us</a>
-      </aside>
-      <div>
-        <details class="faq"><summary>What are the requirements to become a Freemason?</summary><p>Candidates must be male; at least 21 years of age; able to profess a belief in God or a supreme being; and of good character.</p></details>
-        <details class="faq"><summary>Do I have to be invited to join?</summary><p>Normally yes, to ensure that you seek to become a Freemason of your own free will. However, if you do not know anybody that is a Freemason and have enjoyed your visit to our website, we will be pleased to answer any questions, arrange a tour of our Lodge or find out where your local Masonic meeting place is.</p></details>
-        <details class="faq"><summary>Will it cost me anything to join?</summary><p>Yes, there is an initial joining fee which covers the cost of the Three Degrees, administration costs and Lodge dues. Thereafter you will be required to pay an annual subscription. At regular meetings you will have to pay for your evening meal (Festive Board), donate to charity (whatever you wish) and some spends for refreshments. It is not possible to be exact on fees as each Lodge is different geographically and in membership size.</p></details>
-        <details class="faq"><summary>Is it true that you are a Secret Society?</summary><p>This could not be further from the truth — just look in your local Yellow Pages or community directory and you will find a listing of your local Masonic meeting place. You can also visit the United Grand Lodge of England website for more information. As a point of interest you can arrange a tour of U.G.L.E. which is a wonderful experience.</p></details>
-        <details class="faq"><summary>So why do you have passwords and handshakes?</summary><p>Freemasons have various modes of recognition — signals, grips, signs, and phrases. These are used whenever we meet and when visiting different Lodges.</p></details>
-        <details class="faq"><summary>Isn't Freemasonry simply for those well off?</summary><p>There is no denying that we have members from affluent backgrounds. However you will find in any Lodge members from all walks of life. Regardless of background, life experience or status, providing you meet the criteria of what makes a good Mason there is no reason you cannot join.</p></details>
-        <details class="faq"><summary>Isn't this simply a place to meet to do business deals?</summary><p>Absolutely not. That would be a misuse of membership and subject to Masonic discipline. On his entry into Freemasonry each candidate states unequivocally that he expects no material gain from his membership. Abuse of membership can result in penalties varying from temporary suspension to expulsion.</p></details>
-        <details class="faq"><summary>How do I find out more about joining?</summary><p>Simply contact us or contact the Grand Lodge of England or the Province of Surrey. Their details can be found on our website. We will be happy to answer any other questions.</p></details>
-        <details class="faq"><summary>What is the next step?</summary><p>If you have already decided you would like to join, request the joining application. A short informal interview will be conducted and as long as you meet the criteria of the Lodge and that of the United Grand Lodge of England, a date will be set for you to join. It's that simple!</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section class="quote-band">
-    <div class="wrap quote">
-      <blockquote>
-        <p>It seems to me that young people are searching in our society for meaning, depth, and focus to their lives. They are searching for a philosophy and ethic that will help them to live a better life. They are searching for growth and self improvement. In short they are searching for what Freemasonry in its purest form offers them.</p>
-        <cite>Member, Cranleigh Lodge</cite>
-      </blockquote>
-    </div>
-  </section>
-</div>
-
-<!-- ══════════ CONTACT ══════════ -->
-<div id="page-contact" class="page">
-  <section class="page-head">
-    <div class="wrap">
-      <div class="gold-rule"></div>
-      <h1>Contact us</h1>
-    </div>
-  </section>
-  <div class="chequer" aria-hidden="true"></div>
-
-  <div class="contact-grid">
-    <div class="contact-side">
-      <h2>Enquire about joining</h2>
-      <p>For more information on Cranleigh Lodge and joining us, please contact us. We welcome enquiries from any man who is curious about what Freemasonry has to offer.</p>
-      <a class="mail" href="mailto:info@cranleighmasons.org.uk">info@cranleighmasons.org.uk</a>
-      <div class="affil-row">
-        <a href="https://www.ugle.org.uk/" target="_blank" rel="noopener"><img src="images/UGLE.png" alt="United Grand Lodge of England"></a>
-        <a href="https://surreyfreemasons.org.uk/" target="_blank" rel="noopener"><img src="images/Provincial-Grand-Lodge-of-Surrey.png" alt="Provincial Grand Lodge of Surrey"></a>
-      </div>
-    </div>
-    <div class="contact-form-wrap">
-      <h2>Send us a message</h2>
-      <form id="contactForm" novalidate>
-        <div class="field"><label for="fname">Name *</label><input id="fname" name="name" type="text" autocomplete="name" required><p class="err">Please enter your name.</p></div>
-        <div class="field"><label for="fphone">Phone *</label><input id="fphone" name="phone" type="tel" autocomplete="tel" required><p class="err">Please enter a phone number we can reach you on.</p></div>
-        <div class="field"><label for="femail">Email *</label><input id="femail" name="email" type="email" autocomplete="email" required><p class="err">Please enter a valid email address.</p></div>
-        <div class="field"><label for="fmessage">Message</label><textarea id="fmessage" name="message"></textarea></div>
-        <p class="form-note">When you send this, your email app opens with your message ready to go to info@cranleighmasons.org.uk.</p>
-        <button class="btn btn-navy" type="submit">Send enquiry</button>
-        <p class="form-status" id="formStatus" role="status"></p>
-      </form>
-    </div>
-  </div>
-</div>
-
 </main>
 
-<div class="chequer" aria-hidden="true"></div>
+<div class="chequer-wave" aria-hidden="true"></div>
+
+<!-- ═══ FOOTER ═══ -->
 <footer>
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <span class="brand"><img src="images/logo.png" alt="Cranleigh Masons"></span>
-        <p>Cranleigh Lodge No. 3445, Province of Surrey.</p>
+        <a class="brand" href="/" aria-label="Cranleigh Lodge, home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 20 L12 5 L21 20"/><path d="M3 20 L21 5"/>
+              <circle cx="12" cy="5" r="0.9" fill="currentColor"/><path d="M9 15 h6"/>
+            </svg>
+          </span>
+          <span class="brand-text"><b>Cranleigh Lodge</b><span>No. 3445</span></span>
+        </a>
+        <p>Province of Surrey, consecrated 1910.</p>
+        <div class="foot-meet">
+          <b>We meet at</b>
+          Cranleigh Masonic Hall, Village Way, Cranleigh, Surrey <!-- TODO(lodge): confirm full postal address, including postcode -->
+        </div>
+        <p class="foot-charity">Supporting local and Masonic charities.<br><!-- TODO(lodge): name the charities currently supported this year --></p>
       </div>
       <ul class="foot-links">
-        <li><a href="#/home">Home</a></li>
-        <li><a href="#/freemasonry">Freemasonry</a></li>
-        <li><a href="#/lodge">Cranleigh Lodge</a></li>
-        <li><a href="#/faqs">FAQs</a></li>
-        <li><a href="festiveBoard/">Festive Board</a></li>
-        <li><a href="#/contact">Contact</a></li>
+        <li><a href="/">Home</a></li>
+        <li><a href="/freemasonry/">About Freemasonry</a></li>
+        <li><a href="/lodge/">The Lodge</a></li>
+        <li><a href="/joining/">Joining</a></li>
+        <li><a href="/faqs/">FAQs</a></li>
+        <li><a href="/festive-board/">Festive Board</a></li>
+        <li><a href="/contact/">Contact</a></li>
       </ul>
-      <p class="foot-contact">Enquiries<br><a href="mailto:info@cranleighmasons.org.uk">info@cranleighmasons.org.uk</a></p>
+      <div class="foot-contact">
+        <b style="color:#fff;display:block;font-weight:500">Enquiries</b>
+        <a href="mailto:info@cranleighmasons.org.uk">info@cranleighmasons.org.uk</a>
+        <p style="margin-top:1.25rem"><a class="btn btn-ghost" style="font-size:.85rem;padding:.6rem 1.1rem" href="/contact/">Make an enquiry</a></p>
+      </div>
     </div>
-    <p class="foot-bottom">© 2026 Cranleigh Lodge No.3445. All rights reserved.</p>
+    <div class="foot-bottom">
+      <span>© 2026 Cranleigh Lodge No. 3445. All rights reserved.</span>
+      <span>
+        <a href="https://www.ugle.org.uk/" target="_blank" rel="noopener">UGLE</a>
+        &nbsp;·&nbsp;
+        <a href="https://surreyfreemasons.org.uk/" target="_blank" rel="noopener">Province of Surrey</a>
+        &nbsp;·&nbsp;
+        <a href="/privacy/">Privacy</a>
+      </span>
+    </div>
   </div>
 </footer>
 
-<script>
-// ── ROUTING: each view has its own address (#/freemasonry etc.) so it can be linked and used with Back ──
-const PAGE_TITLES = {
-  home: 'Cranleigh Lodge No.3445 – Freemasons in Cranleigh, Surrey',
-  freemasonry: 'Freemasonry – Cranleigh Lodge No.3445',
-  lodge: 'Our Lodge and History – Cranleigh Lodge No.3445',
-  faqs: 'FAQs – Cranleigh Lodge No.3445',
-  contact: 'Contact Us – Cranleigh Lodge No.3445'
-};
-function routeFromHash() {
-  const m = location.hash.match(/^#\/(\w+)/);
-  const id = m && document.getElementById('page-' + m[1]) ? m[1] : 'home';
-  document.title = PAGE_TITLES[id];
-  document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + id));
-  document.querySelectorAll('.nav-links a').forEach(a => {
-    if (a.dataset.page === id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
-    a.classList.toggle('active', a.dataset.page === id);
-  });
-  closeMenu();
-  window.scrollTo({ top: 0, behavior: 'instant' });
-}
-window.addEventListener('hashchange', routeFromHash);
-
-// ── MOBILE MENU ──
-const burger = document.getElementById('burger'), menu = document.getElementById('mobileMenu');
-function closeMenu() { menu.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }
-burger.addEventListener('click', () => {
-  const open = menu.classList.toggle('open');
-  burger.setAttribute('aria-expanded', String(open));
-});
-
-// ── FREEMASONRY: contents list built from the headings ──
-(function () {
-  const toc = document.getElementById('toc');
-  const secs = [...document.querySelectorAll('#doc > section')];
-  const btns = secs.map((sec, i) => {
-    sec.id = 'fm-' + i;
-    const li = document.createElement('li'), b = document.createElement('button');
-    b.type = 'button'; b.textContent = sec.querySelector('h2').textContent;
-    b.addEventListener('click', () => sec.scrollIntoView({ behavior: 'smooth', block: 'start' }));
-    li.appendChild(b); toc.appendChild(li); return b;
-  });
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver(es => {
-      es.forEach(e => { if (e.isIntersecting) btns.forEach((b, i) => b.classList.toggle('on', secs[i] === e.target)); });
-    }, { rootMargin: '-20% 0px -70% 0px' });
-    secs.forEach(s => io.observe(s));
-  }
-})();
-
-// ── CONTACT FORM: opens the visitor's email app with the message filled in ──
-document.getElementById('contactForm').addEventListener('submit', function (e) {
-  e.preventDefault();
-  const f = this, status = document.getElementById('formStatus');
-  const name = f.name.value.trim(), phone = f.phone.value.trim(), email = f.email.value.trim(), message = f.message.value.trim();
-  const checks = [[f.name, !!name], [f.phone, !!phone], [f.email, /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)]];
-  let first = null;
-  checks.forEach(([el, ok]) => { el.closest('.field').classList.toggle('bad', !ok); if (!ok && !first) first = el; });
-  if (first) { first.focus(); status.classList.remove('show'); return; }
-  const body = `Name: ${name}\nPhone: ${phone}\nEmail: ${email}\n\n${message}`;
-  window.location.href = 'mailto:info@cranleighmasons.org.uk?subject=' + encodeURIComponent('Enquiry from the Cranleigh Lodge website') + '&body=' + encodeURIComponent(body);
-  status.textContent = 'Your email app should now be open with your message ready to send. If nothing opened, please email info@cranleighmasons.org.uk directly.';
-  status.classList.add('show');
-});
-
-document.querySelector('.skip').addEventListener('click', e => { e.preventDefault(); document.getElementById('main').focus(); });
-
-routeFromHash();
-</script>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>
