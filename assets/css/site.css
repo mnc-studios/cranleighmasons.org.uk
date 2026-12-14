@@ -233,16 +233,16 @@ h4, h5 { font-family: var(--serif); font-weight: 500; color: var(--ink); font-va
   font-variation-settings: "opsz" 24;
 }
 .hero-tag::before { content: ''; width: 44px; height: 2px; background: var(--gold); flex: none; }
-.hero h1 { color: var(--white); font-size: clamp(3rem, 7vw, 5.6rem); font-weight: 450; line-height: 1.02; max-width: 16ch; }
+.hero h1 { color: var(--white); font-size: clamp(2.8rem, 6.6vw, 5.4rem); font-weight: 450; line-height: 1.02; max-width: 12ch; }
 .hero h1 em { display: block; font-style: italic; color: var(--gold-light); font-weight: 400; margin-top: .25rem; }
 .hero h1 .word { display: inline-block; opacity: 0; transform: translateY(14px); animation: word-up .7s var(--ease) both; animation-delay: var(--d, 0s); }
 .hero h1 .word.gold { color: var(--gold-light); }
 @keyframes word-up { to { opacity: 1; transform: none; } }
-.hero-motto { margin-top: 2rem; font-family: var(--serif); font-size: 1.35rem; color: rgba(255,255,255,.88); opacity: 0; animation: ease-in 1.4s .9s var(--ease) both; font-variation-settings: "opsz" 36; }
-.hero-motto span { font-style: italic; }
-.hero-motto small { display: block; margin-top: .2rem; font-family: var(--sans); font-size: .95rem; color: rgba(255,255,255,.7); }
-@keyframes ease-in { to { opacity: 1; } }
-.hero-btns { margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap; opacity: 0; animation: ease-in .6s 1.2s var(--ease) both; }
+.hero-motto { margin-top: 2rem; font-family: var(--serif); color: rgba(255,255,255,.88); opacity: 0; animation: fade-in 1.4s 1.2s var(--ease) both; font-variation-settings: "opsz" 36; }
+.hero-motto .motto-italic { display: block; font-style: italic; font-size: 1.75rem; color: var(--gold-light); font-variation-settings: "opsz" 48; }
+.hero-motto small { display: block; margin-top: .3rem; font-family: var(--sans); font-size: .95rem; color: rgba(255,255,255,.7); }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.hero-btns { margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap; opacity: 0; animation: fade-in .6s 1.2s var(--ease) both; }
 
 /* hero arch — the lodge photo sits inside a tall round-top mask, widens on scroll */
 .hero-arch {
@@ -374,13 +374,14 @@ h4, h5 { font-family: var(--serif); font-weight: 500; color: var(--ink); font-va
   height: 80vh; min-height: 520px; overflow: hidden;
 }
 .horizline-rail {
-  display: flex; height: 100%; align-items: center; gap: clamp(1.5rem, 4vw, 3rem);
+  display: flex; height: 100%; align-items: start; gap: clamp(1.5rem, 4vw, 3rem);
+  padding-block: 3rem;
   padding-inline: var(--gutter);
   will-change: transform;
   transform: translate3d(var(--x, 0), 0, 0);
 }
 .horizline-card {
-  flex: 0 0 min(72vw, 540px);
+  flex: 0 0 min(68vw, 460px);
   background: var(--white);
   border: 1px solid var(--rule);
   border-radius: 2px;
@@ -396,10 +397,10 @@ h4, h5 { font-family: var(--serif); font-weight: 500; color: var(--ink); font-va
   content: ''; display: block; width: 32px; height: 3px; background: var(--gold); margin-top: .5rem;
 }
 .horizline-card figure img {
-  width: 100%; height: auto; border-radius: 2px;
+  width: 100%; height: 220px; object-fit: cover; border-radius: 2px;
 }
 .horizline-card figcaption { font-size: .85rem; color: var(--body-mute); margin-top: .5rem; font-style: italic; }
-.horizline-card p { font-size: .98rem; line-height: 1.6; }
+.horizline-card p { font-size: .95rem; line-height: 1.55; }
 .horizline-rail .era-rail {
   flex: 0 0 min(42vw, 520px); display: grid; grid-template-columns: 1fr; align-items: center; gap: 1rem;
   padding-block: 1rem;

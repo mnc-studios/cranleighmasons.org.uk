@@ -169,9 +169,11 @@
     var outer = document.querySelector('.horizline');
     var rail  = document.querySelector('.horizline-rail');
     if (!outer || !rail || prefersReduce) return;
+    var mql = window.matchMedia('(max-width: 960px)');
     /* fake-pin: outer container is tall, inner track is sticky,
        inner rail translates based on scroll inside outer. */
     var measure = function () {
+      if (mql.matches) { outer.style.height = ''; outer.__distance = 0; return; }
       var railWidth = rail.scrollWidth;
       var viewportWidth = outer.clientWidth;
       var distance = Math.max(0, railWidth - viewportWidth);
@@ -181,6 +183,7 @@
     var raf = 0;
     var tick = function () {
       raf = 0;
+      if (mql.matches) { rail.style.setProperty('--x', '0px'); return; }
       var rect = outer.getBoundingClientRect();
       var distance = outer.__distance || 0;
       var vh = window.innerHeight;
