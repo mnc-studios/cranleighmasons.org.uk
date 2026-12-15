@@ -3,23 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cranleigh Lodge No.3445 – Freemasons in Cranleigh, Surrey</title>
-<meta name="description" content="Cranleigh Lodge No. 3445, Province of Surrey, has met in Cranleigh since 1910. Find out what Freemasonry is, what the lodge does for the community, and how to get in touch about joining.">
+<title>Cranleigh Lodge No. 3445 – Freemasons in Cranleigh, Surrey</title>
+<meta name="description" content="Cranleigh Lodge No. 3445, Province of Surrey, has met in Cranleigh since 1910. Learn about Freemasonry, our history and how to enquire about joining.">
 <link rel="canonical" href="https://mnc-studios.github.io/cranleighmasons.org.uk/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cranleigh Lodge No. 3445">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://mnc-studios.github.io/cranleighmasons.org.uk/">
-<meta property="og:title" content="Cranleigh Lodge No.3445 – Freemasons in Cranleigh, Surrey">
-<meta property="og:description" content="Cranleigh Lodge No. 3445, Province of Surrey, has met in Cranleigh since 1910. Find out what Freemasonry is, what the lodge does for the community, and how to get in touch about joining.">
+<meta property="og:title" content="Cranleigh Lodge No. 3445 – Freemasons in Cranleigh, Surrey">
+<meta property="og:description" content="Cranleigh Lodge No. 3445, Province of Surrey, has met in Cranleigh since 1910. Learn about Freemasonry, our history and how to enquire about joining.">
 <meta property="og:image" content="https://mnc-studios.github.io/cranleighmasons.org.uk/images/og-image.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Cranleigh Lodge crest beside a photo of the lodge room with its chequered carpet">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cranleigh Lodge No.3445 – Freemasons in Cranleigh, Surrey">
-<meta name="twitter:description" content="Cranleigh Lodge No. 3445, Province of Surrey, has met in Cranleigh since 1910. Find out what Freemasonry is, what the lodge does for the community, and how to get in touch about joining.">
+<meta name="twitter:title" content="Cranleigh Lodge No. 3445 – Freemasons in Cranleigh, Surrey">
+<meta name="twitter:description" content="Cranleigh Lodge No. 3445, Province of Surrey, has met in Cranleigh since 1910. Learn about Freemasonry, our history and how to enquire about joining.">
 <meta name="twitter:image" content="https://mnc-studios.github.io/cranleighmasons.org.uk/images/og-image.jpg">
 <meta name="twitter:image:alt" content="The Cranleigh Lodge crest beside a photo of the lodge room with its chequered carpet">
 <link rel="icon" href="images/icono.png">
@@ -688,16 +688,24 @@
 <script>
 // ── ROUTING: each view has its own address (#/freemasonry etc.) so it can be linked and used with Back ──
 const PAGE_TITLES = {
-  home: 'Cranleigh Lodge No.3445 – Freemasons in Cranleigh, Surrey',
-  freemasonry: 'Freemasonry – Cranleigh Lodge No.3445',
-  lodge: 'Our Lodge and History – Cranleigh Lodge No.3445',
-  faqs: 'FAQs – Cranleigh Lodge No.3445',
-  contact: 'Contact Us – Cranleigh Lodge No.3445'
+  home: 'Cranleigh Lodge No. 3445 – Freemasons in Cranleigh, Surrey',
+  freemasonry: 'What Is Freemasonry? – Cranleigh Lodge No. 3445',
+  lodge: 'Our Lodge and History – Cranleigh Lodge No. 3445',
+  faqs: 'FAQs About Joining – Cranleigh Lodge No. 3445',
+  contact: 'Contact Us – Cranleigh Lodge No. 3445'
+};
+const PAGE_DESCS = {
+  home: 'Cranleigh Lodge No. 3445, Province of Surrey, has met in Cranleigh since 1910. Learn about Freemasonry, our history and how to enquire about joining.',
+  freemasonry: 'What Freemasonry is, why people join, the promises Freemasons take, who can join, and whether it is a religion, a secret society or involved in politics.',
+  lodge: 'Cranleigh Lodge since 1910: from the old Village Hall on the Ewhurst Road to the Masonic Hall in Village Way, our motto Festina Lente and life as a member.',
+  faqs: 'Answers to common questions about joining Cranleigh Lodge: the requirements, whether you must be invited, the cost, secrecy, and what the next step is.',
+  contact: 'Contact Cranleigh Lodge No. 3445 in Cranleigh, Surrey, to ask a question about Freemasonry or to enquire about joining the lodge.'
 };
 function routeFromHash() {
   const m = location.hash.match(/^#\/(\w+)/);
   const id = m && document.getElementById('page-' + m[1]) ? m[1] : 'home';
   document.title = PAGE_TITLES[id];
+  const md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute('content', PAGE_DESCS[id]);
   document.querySelectorAll('.page').forEach(p => { const on = p.id === 'page-' + id; p.classList.toggle('active', on); p.classList.toggle('enter', on && !!window.__routed); });
   window.__routed = true;
   document.querySelectorAll('.nav-links a').forEach(a => {
