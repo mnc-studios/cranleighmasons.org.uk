@@ -23,9 +23,16 @@
 <meta name="twitter:image" content="https://mnc-studios.github.io/cranleighmasons.org.uk/images/og-image.jpg">
 <meta name="twitter:image:alt" content="The Cranleigh Lodge crest beside a photo of the lodge room with its chequered carpet">
 <link rel="icon" href="images/icono.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..650;1,9..144,400..600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="images/inside-masonic-lodge-1400.webp" imagesrcset="images/inside-masonic-lodge-640.webp 640w, images/inside-masonic-lodge-960.webp 960w, images/inside-masonic-lodge-1400.webp 1400w, images/inside-masonic-lodge-2000.webp 2000w" imagesizes="100vw" fetchpriority="high">
+<style>
+  @font-face { font-family: 'Fraunces'; src: url(fonts/fraunces-normal.woff2) format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
+  @font-face { font-family: 'Fraunces'; src: url(fonts/fraunces-italic.woff2) format('woff2'); font-weight: 100 900; font-style: italic; font-display: swap; }
+  @font-face { font-family: 'Instrument Sans'; src: url(fonts/instrument-sans-latin-400-normal.woff2) format('woff2'); font-weight: 400; font-display: swap; }
+  @font-face { font-family: 'Instrument Sans'; src: url(fonts/instrument-sans-latin-500-normal.woff2) format('woff2'); font-weight: 500; font-display: swap; }
+  @font-face { font-family: 'Instrument Sans'; src: url(fonts/instrument-sans-latin-600-normal.woff2) format('woff2'); font-weight: 600; font-display: swap; }
+</style>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -50,7 +57,7 @@
 
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
   body { font-family: var(--sans); font-size: 1.0625rem; line-height: 1.7; color: var(--body); background: var(--white); overflow-x: hidden; }
-  img { max-width: 100%; display: block; }
+  img { max-width: 100%; height: auto; display: block; }
   a { color: inherit; }
   h1, h2, h3 { font-family: var(--serif); font-weight: 500; color: var(--ink); line-height: 1.12; letter-spacing: -0.01em; font-variation-settings: "opsz" 96; }
   :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
@@ -89,7 +96,8 @@
 
   /* ── VIEWS ── */
   .page { display: none; }
-  .page.active { display: block; animation: view-in .35s ease both; }
+  .page.active { display: block; }
+  .page.active.enter { animation: view-in .35s ease both; }
   @keyframes view-in { from { opacity: 0; } to { opacity: 1; } }
 
   /* ── SHARED BLOCKS ── */
@@ -281,7 +289,7 @@
 
 <header class="site-nav">
   <div class="wrap">
-    <a class="brand" href="#/home" aria-label="Cranleigh Masons – home"><img src="images/logo.png" alt="Cranleigh Masons"></a>
+    <a class="brand" href="#/home" aria-label="Cranleigh Masons – home"><img src="images/logo.webp" width="911" height="232" alt="Cranleigh Masons"></a>
     <nav aria-label="Main">
       <ul class="nav-links">
         <li><a href="#/home" data-page="home">Home</a></li>
@@ -310,7 +318,7 @@
 <div id="page-home" class="page active">
 
   <section class="hero">
-    <img class="hero-img" src="images/inside-masonic-lodge.jpg" alt="Inside the lodge room at Cranleigh: the chequered floor and the lodge banner behind the Master's chair">
+    <img class="hero-img" src="images/inside-masonic-lodge-1400.webp" srcset="images/inside-masonic-lodge-640.webp 640w, images/inside-masonic-lodge-960.webp 960w, images/inside-masonic-lodge-1400.webp 1400w, images/inside-masonic-lodge-2000.webp 2000w" sizes="100vw" width="2000" height="1568" fetchpriority="high" decoding="async" alt="Inside the lodge room at Cranleigh: the chequered floor and the lodge banner behind the Master's chair">
     <div class="wrap">
       <div>
         <p class="hero-tag rise">Province of Surrey · Lodge No. 3445</p>
@@ -322,7 +330,7 @@
         </div>
       </div>
       <div class="crest-wrap rise d4">
-        <div class="crest"><img src="images/Cranleigh-Lodge.gif" alt="Cranleigh Lodge No. 3445 crest"></div>
+        <div class="crest"><img src="images/Cranleigh-Lodge.webp" width="200" height="200" decoding="async" alt="Cranleigh Lodge No. 3445 crest"></div>
         <p class="crest-caption">Est. 1910</p>
       </div>
     </div>
@@ -343,8 +351,8 @@
   <section class="affil" aria-label="Governing bodies">
     <div class="wrap">
       <p>Working under</p>
-      <a href="https://www.ugle.org.uk/" target="_blank" rel="noopener"><img src="images/UGLE.png" alt="United Grand Lodge of England"></a>
-      <a href="https://surreyfreemasons.org.uk/" target="_blank" rel="noopener"><img src="images/Provincial-Grand-Lodge-of-Surrey.png" alt="Provincial Grand Lodge of Surrey"></a>
+      <a href="https://www.ugle.org.uk/" target="_blank" rel="noopener"><img src="images/UGLE.webp" width="258" height="134" loading="lazy" decoding="async" alt="United Grand Lodge of England"></a>
+      <a href="https://surreyfreemasons.org.uk/" target="_blank" rel="noopener"><img src="images/Provincial-Grand-Lodge-of-Surrey.webp" width="318" height="362" loading="lazy" decoding="async" alt="Provincial Grand Lodge of Surrey"></a>
     </div>
   </section>
 
@@ -355,7 +363,7 @@
         <h2 class="h-xl">A moral code. A study in the art of life. <em>A way of life.</em></h2>
       </div>
       <div class="intro-side">
-        <img src="images/stone-G.png" alt="The Square and Compasses with the letter G, carved in stone">
+        <img src="images/stone-G.webp" width="375" height="449" loading="lazy" decoding="async" alt="The Square and Compasses with the letter G, carved in stone">
         <p class="lead">Our goal is to provide a positive insight into what Freemasonry has to offer. Within these pages you will find out about Freemasonry in general, about Cranleigh Freemasons and the Province of Surrey.</p>
         <a class="link-arrow" href="#/freemasonry">What is Freemasonry? <span aria-hidden="true">→</span></a>
       </div>
@@ -506,11 +514,11 @@
         <p>Cranleigh Lodge No.3445 is a Masonic lodge situated in the heart of Surrey, working under the United Grand Lodge of England and the Provincial Grand Lodge of Surrey.</p>
         <p>Our motto, <em>Festina Lente</em>, means 'make haste slowly' or, more colloquially, 'more haste, less speed'.</p>
         <div class="affil-row">
-          <a href="https://www.ugle.org.uk/" target="_blank" rel="noopener"><img src="images/UGLE.png" alt="United Grand Lodge of England"></a>
-          <a href="https://surreyfreemasons.org.uk/" target="_blank" rel="noopener"><img src="images/Provincial-Grand-Lodge-of-Surrey.png" alt="Provincial Grand Lodge of Surrey"></a>
+          <a href="https://www.ugle.org.uk/" target="_blank" rel="noopener"><img src="images/UGLE.webp" width="258" height="134" loading="lazy" decoding="async" alt="United Grand Lodge of England"></a>
+          <a href="https://surreyfreemasons.org.uk/" target="_blank" rel="noopener"><img src="images/Provincial-Grand-Lodge-of-Surrey.webp" width="318" height="362" loading="lazy" decoding="async" alt="Provincial Grand Lodge of Surrey"></a>
         </div>
       </div>
-      <div class="crest"><img src="images/Cranleigh-Lodge.gif" alt="Cranleigh Lodge No. 3445 crest"></div>
+      <div class="crest"><img src="images/Cranleigh-Lodge.webp" width="200" height="200" loading="lazy" decoding="async" alt="Cranleigh Lodge No. 3445 crest"></div>
     </div>
   </section>
 
@@ -528,7 +536,7 @@
               <p>The history begins in 1910 when it was consecrated in the old Village Hall which was its first home. The old Village Hall was situated on the Ewhurst Road and is not to be confused with the current Village Hall which was built in 1933. A very distinguished Church of England clergyman helped to consecrate the Lodge: the Rev Canon Herbert William Turner M.A. The Provincial Grand Master led the Dedication team, The Hon Sir Thomas Bucknill M.P.</p>
               <p>The first Worshipful Master was W. Bro. Frank Gustavus Naumann, a wealthy local merchant. Two early tragedies beset the Lodge: the Secretary, Fred Hallows died in 1912 and on the 7th May 1915 the British transatlantic passenger liner Lusitania was torpedoed by a German submarine, taking the life of W. Bro. Frank Naumann.</p>
             </div>
-            <figure><img src="images/old-building.png" alt="The old Village Hall, 1910" loading="lazy"><figcaption>The old Village Hall, 1910</figcaption></figure>
+            <figure><img src="images/old-building.webp" width="569" height="316" decoding="async" alt="The old Village Hall, 1910" loading="lazy"><figcaption>The old Village Hall, 1910</figcaption></figure>
           </div>
         </article>
 
@@ -539,7 +547,7 @@
               <p>In 1953, the Lodge sold the Masonic Hall to the British Legion for £5000 but continued to rent the Hall for £100 per annum. The Lodge and the Legion had reversed roles!</p>
               <p>Local builder and devoted member Ernest Samuel Warren gave the Lodge the site the present Masonic Hall stands on today in Village Way and laid the foundation stone on 10th November 1954. The new Masonic Hall was opened by the Provincial Grand Master, R.W. Bro. Lieut-Col. H. A. Mann O.B.E. M.C. on 12th October 1955.</p>
             </div>
-            <figure><img src="images/lodge-building.jpg" alt="Cranleigh Masonic Hall" loading="lazy"><figcaption>Cranleigh Masonic Hall</figcaption></figure>
+            <figure><img src="images/lodge-building.webp" width="500" height="329" decoding="async" alt="Cranleigh Masonic Hall" loading="lazy"><figcaption>Cranleigh Masonic Hall</figcaption></figure>
           </div>
         </article>
 
@@ -550,7 +558,7 @@
               <p>In 1997, the Surrey Festival supported the Masonic Foundation for the Sick and Aged and it realized the sum of £7.5 million. The Cranleigh Lodge’s contribution was £41,000, the 11th highest in Surrey. Latterly for the 2008 Surrey Festival the Cranleigh Lodge contributed £11,000 towards a total of £3.6 million raised for the Royal Masonic Institute for Girls and Boys.</p>
               <p>In 1985 the Lodge decided to retire its existing Banner, gifted to it in 1911. A new Banner was dedicated by the Deputy Provincial Grand Master W. Bro. P. A. Toler on 9th April 1986.</p>
             </div>
-            <figure><img src="images/lodge-banner.jpg" alt="Cranleigh Lodge Banner" loading="lazy"><figcaption>The Lodge Banner, dedicated 1986</figcaption></figure>
+            <figure><img src="images/lodge-banner.webp" width="362" height="480" decoding="async" alt="Cranleigh Lodge Banner" loading="lazy"><figcaption>The Lodge Banner, dedicated 1986</figcaption></figure>
           </div>
         </article>
       </div>
@@ -634,8 +642,8 @@
       <p>For more information on Cranleigh Lodge and joining us, please contact us. We welcome enquiries from any man who is curious about what Freemasonry has to offer.</p>
       <a class="mail" href="mailto:info@cranleighmasons.org.uk">info@cranleighmasons.org.uk</a>
       <div class="affil-row">
-        <a href="https://www.ugle.org.uk/" target="_blank" rel="noopener"><img src="images/UGLE.png" alt="United Grand Lodge of England"></a>
-        <a href="https://surreyfreemasons.org.uk/" target="_blank" rel="noopener"><img src="images/Provincial-Grand-Lodge-of-Surrey.png" alt="Provincial Grand Lodge of Surrey"></a>
+        <a href="https://www.ugle.org.uk/" target="_blank" rel="noopener"><img src="images/UGLE.webp" width="258" height="134" loading="lazy" decoding="async" alt="United Grand Lodge of England"></a>
+        <a href="https://surreyfreemasons.org.uk/" target="_blank" rel="noopener"><img src="images/Provincial-Grand-Lodge-of-Surrey.webp" width="318" height="362" loading="lazy" decoding="async" alt="Provincial Grand Lodge of Surrey"></a>
       </div>
     </div>
     <div class="contact-form-wrap">
@@ -660,7 +668,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <span class="brand"><img src="images/logo.png" alt="Cranleigh Masons"></span>
+        <span class="brand"><img src="images/logo.webp" width="911" height="232" alt="Cranleigh Masons"></span>
         <p>Cranleigh Lodge No. 3445, Province of Surrey.</p>
       </div>
       <ul class="foot-links">
@@ -690,7 +698,8 @@ function routeFromHash() {
   const m = location.hash.match(/^#\/(\w+)/);
   const id = m && document.getElementById('page-' + m[1]) ? m[1] : 'home';
   document.title = PAGE_TITLES[id];
-  document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + id));
+  document.querySelectorAll('.page').forEach(p => { const on = p.id === 'page-' + id; p.classList.toggle('active', on); p.classList.toggle('enter', on && !!window.__routed); });
+  window.__routed = true;
   document.querySelectorAll('.nav-links a').forEach(a => {
     if (a.dataset.page === id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     a.classList.toggle('active', a.dataset.page === id);
